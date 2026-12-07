@@ -28,8 +28,20 @@ def impute_nan_with_mean(X):
     return arr
     # pass
 
-# Step 2 - compute_iqr_bounds (not yet solved)
-# TODO: implement
+# Step 2 - compute_iqr_bounds
+def compute_iqr_bounds(X, k=1.5):
+    # TODO: Compute per-column lower/upper clip bounds using the IQR rule.
+    
+    # Calculate Q1 (25th) and Q3 (75th) in a single pass
+    q1, q3 = np.percentile(X, [25, 75], axis=0)
+    iqr = q3 - q1
+
+    # Compute lower and upper fences
+    lower = q1 - (k * iqr)
+    upper = q3 + (k * iqr)
+
+
+    return(lower, upper)
 
 # Step 3 - clip_columns (not yet solved)
 # TODO: implement
