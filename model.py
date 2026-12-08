@@ -115,8 +115,14 @@ def fit_standardizer(X):
 
     return([mean, std_dev])
 
-# Step 8 - apply_standardizer (not yet solved)
-# TODO: implement
+# Step 8 - apply_standardizer
+def apply_standardizer(X, mean, std):
+    # TODO: Return the scaled matrix (X - mean) / std via broadcasting.
+    pass
+
+    arr = X.copy()
+
+    return ((arr - mean) / std )
 
 # Step 9 - add_bias_column (not yet solved)
 # TODO: implement
