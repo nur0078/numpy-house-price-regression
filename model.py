@@ -88,6 +88,10 @@ def append_column(X, col):
     # need to return (N, F+1)
     return np.array(arr)
 
+
+    # np solution below
+    # new_col = np.append(X, col, axis=1)
+
 # Step 6 - one_hot_encode (not yet solved)
 # TODO: implement
 
