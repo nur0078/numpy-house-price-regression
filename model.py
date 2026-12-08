@@ -128,11 +128,7 @@ def apply_standardizer(X, mean, std):
 def add_bias_column(X):
     # TODO: Prepend a column of ones to a 2-D feature matrix X...
     
-
     X_new = np.hstack((np.ones((X.shape[0], 1)), X))
-
-
-
     
     return X_new
 
